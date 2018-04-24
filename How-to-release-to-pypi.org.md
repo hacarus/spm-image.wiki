@@ -9,4 +9,4 @@
 * check [CI result](https://travis-ci.org/hacarus/spm-image) and confirm no broken build out there
 * bump version in `spmimage/__init__.py` and push it to `development` branch and wait until CI test finishes
 * merge `development` with `master` and add tag to the commit
-* run `python clean sdist upload`
+* run `python setup.py clean sdist`. If no error happens, then run `python setup.py clean sdist upload`.
